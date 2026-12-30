@@ -2,4 +2,12 @@
 
 A party brawler for up to 16 players. Fight on platforms in space, then inside falling blocks, a snake, a chess board and more.
 
-Downloads for Windows and Mac will be here soon.
+**[Download for Windows](https://github.com/JakobiWells/Games/releases/download/retroraiders/RetroRaiders.exe)**   |   **[Download for Mac](https://github.com/JakobiWells/Games/releases/download/retroraiders/RetroRaiders-Mac.dmg)**
+
+You only have to do this once. After that the game updates itself when you open it.
+
+**To play together:** open Steam, then the game. One person picks Play, Host a room, Steam friends. Everyone else picks Play, Join a room.
+
+- **Windows** may say it doesn't recognize the app. Click More info, then Run anyway.
+- **Mac:** drag it to Applications first. The first time, right-click it and choose Open. If that doesn't work, go to System Settings, Privacy & Security, and click Open Anyway.
+- Needs a keyboard or a controller. This is a test version, so things will break.
