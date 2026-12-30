@@ -2,7 +2,7 @@
 
 A party brawler for up to 16 players. Fight on platforms in space, then inside falling blocks, a snake, a chess board and more.
 
-**[Download for Windows](https://github.com/JakobiWells/Games/releases/download/retroraiders/RetroRaiders.exe)**   |   **[Download for Mac](https://github.com/JakobiWells/Games/releases/download/retroraiders/RetroRaiders-Mac.dmg)**
+**[Download for Windows](https://github.com/JakobiWells/Games/raw/main/RetroRaiders/RetroRaiders.exe)**   |   **[Download for Mac](https://github.com/JakobiWells/Games/raw/main/RetroRaiders/RetroRaiders-Mac.dmg)**
 
 You only have to do this once. After that the game updates itself when you open it.
 
