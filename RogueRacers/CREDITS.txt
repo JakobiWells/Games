@@ -1,0 +1,36 @@
+RogueRacers credits
+
+BEATS (Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/)
+Changes made to all of them: start and end trimmed, loudness adjusted, converted to ogg.
+
+  Tokio Drift, Low & Slow, Hazy Highways, Leanin' & Meanin'    Moonwalk
+      https://archive.org/details/jamendo-525524   https://archive.org/details/jamendo-525521
+      https://archive.org/details/jamendo-525525   https://archive.org/details/jamendo-525526
+  Dark Trap Beat                                               Adi Rambo
+      https://archive.org/details/jamendo-394776
+  MERCY, Ghost rider, insomnia                                 podnebo prod.
+      https://archive.org/details/jamendo-402631   https://archive.org/details/jamendo-370491   https://archive.org/details/jamendo-395368
+  Dark Trap _Halloween_                                        The Dark Moon
+      https://archive.org/details/jamendo-248929
+  Hard Trap Hip Hop                                            Sevennotes
+      https://archive.org/details/jamendo-579807
+
+  Red Mass, Boneyard, Grey Sunday, Black Gasoline, Nine Candles, Rusted Halo, Kill the Lights, Slow Bleed and the menu loop were made for the game.
+
+ENGINES
+  Recorded from Engine Simulator by Ange Yaghi, MIT License, Copyright (c) 2022 AngeTheGreat
+      https://github.com/ange-yaghi/engine-sim
+
+TIRES (Creative Commons Attribution 3.0)
+  Car tire squeal skid loop, by audible-edge (Tom Haigh). Trimmed, filtered and looped.
+      https://opengameart.org/content/car-tire-squeal-skid-loop
+
+LETTERING
+  Jacquard 12, Jacquard 24, Jacquarda Bastarda 9, Silkscreen, and a logo that starts from UnifrakturCook. All SIL Open Font License.
+
+ENGINE
+  Made with Godot Engine, MIT License. https://godotengine.org/license
+
+Online play
+  webrtc-native by the Godot Engine contributors, MIT. It includes libdatachannel (MPL 2.0), libjuice (MPL 2.0), usrsctp, libsrtp, plog and Mbed TLS.
+  License texts are in addons/webrtc/LICENSES.txt in the source.
