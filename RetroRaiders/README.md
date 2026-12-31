@@ -10,5 +10,4 @@ You only have to do this once. After that the game updates itself when you open 
 
 - **Windows** may say it doesn't recognize the app. Click More info, then Run anyway.
 - **Mac:** drag it to Applications first. The first time, right-click it and choose Open. If that doesn't work, go to System Settings, Privacy & Security, and click Open Anyway.
-- **Controller stopped working after connecting to Steam?** In your Steam library: Spacewar, Properties, Controller, Disable Steam Input.
 - Needs a keyboard or a controller. This is a test version, so things will break.
